@@ -1,0 +1,38 @@
+{
+  "rows": 7,
+  "failed": 3,
+  "violations": 6,
+  "rules": {
+    "duplicate_event": 1,
+    "invalid_id": 1,
+    "reversed_dates": 1,
+    "unmapped": 1,
+    "invalid_date": 1,
+    "missing_code": 1
+  },
+  "issues": [
+    {
+      "row": 5,
+      "rules": [
+        "duplicate_event",
+        "invalid_id",
+        "reversed_dates"
+      ]
+    },
+    {
+      "row": 6,
+      "rules": [
+        "unmapped",
+        "invalid_date"
+      ]
+    },
+    {
+      "row": 7,
+      "rules": [
+        "missing_code"
+      ]
+    }
+  ],
+  "code_rate": 0.6666666666666666,
+  "event_coverage": 0.8333333333333334
+}
