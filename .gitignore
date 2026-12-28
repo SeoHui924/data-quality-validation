@@ -1,10 +1,13 @@
 *
 !/.gitignore
-!/README.md
-!/example-output.txt
 !/.github/
 !/.github/workflows/
 !/.github/workflows/tests.yml
+!/README.md
 !/demo.py
+!/example-output.txt
 !/quality.py
+!/report.py
+!/sample-report.md
 !/test_quality.py
+!/thresholds.json
